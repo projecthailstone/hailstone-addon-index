@@ -10,6 +10,10 @@ serial 1796215894
 addon projecttriune projecthailstone/hailstone-projecttriune-addon 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 world projecttriune * Project Triune
 
+# Voidforged server add-on.
+addon voidforged mukluk4/voidforged-addon ffd495b7e90033c0cc939ed3fa117fafdd8ddaabe466f8ce569c0215391656e4
+world voidforged * Voidforged
+
 # The NMS server's add-on. No world line yet, so it is in the store and not suggested.
 addon nms projecthailstone/hailstone-nms 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 
