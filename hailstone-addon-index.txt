@@ -1,5 +1,5 @@
 hailstone-addon-index 1
-serial 1796215894
+serial 1796497446
 # Hailstone's add-ons. Hailstone lists them all in its add-on store, and suggests a server's own add-on, on its login
 # screen, to a player whose login server lists one of its worlds. An add-on with no world line is for any server: it
 # is in the store and never suggested. Format: README.md. Sign with tools/sign.sh after every change.
@@ -36,4 +36,4 @@ addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae8
 # Upscalers (Windows only; the add-ons need client 0.7.2-beta or later).
 addon xess projecthailstone/hailstone-xess 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon fsr4 projecthailstone/hailstone-fsr4 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
-signature 5032116b3ff507cbb0cd2921a691226890ff3c84a3a14c9a7c4983ea24161fb9f349a5544549f5f60e558ebaa68284764cf15fb286051c8cb00aab23ac460801
+signature ab67fef8ed0aa44f59554c2f9f718e5322d1d2d8d77a1ebd9a779ce8f7b314ab600da3228c98bfec185e9eaf0e9f61d520452adeb33e97e232e261d36bf2ca03
