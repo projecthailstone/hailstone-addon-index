@@ -24,6 +24,7 @@ addon sentinel fryguy503/hailstone-sentinel e610769e0eb17b1e8666f5b7359ac7c5d3a7
 addon dicewatch fryguy503/Dicewatch e6a69395292b8e2be9b8fb60534e5f9491de987f8c56ca9c215ec600f485f3cc
 addon crest fryguy503/hailstone-crest 52cd4869e167fb7c5e0a948d2643c0c2499d95c275c98f627dc26c5aa8679779
 addon pegworks fryguy503/hailstone-pegworks eb59ac4ab21edf4913529f276d3717877e2e2aa9dd1054e7c0c954d7cc83f289
+addon fct natjster/hailstone-fct 9e7679ac94fe7e6f3739a8b6351b1d8eb856019875928df874246cac9e843eda
 
 # Tools (the tool kind needs client 0.7.0-beta or later).
 addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
