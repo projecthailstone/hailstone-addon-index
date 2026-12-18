@@ -32,6 +32,7 @@ addon pegworks fryguy503/hailstone-pegworks eb59ac4ab21edf4913529f276d3717877e2e
 addon fct natjster/hailstone-fct 9e7679ac94fe7e6f3739a8b6351b1d8eb856019875928df874246cac9e843eda
 addon Bidwatch fryguy503/hailstone-bidwatch c53a3cbf5a41621762b22011ec3f5098967f4c2b7688763aab44c928f969b07f
 addon qol allhopeislost/hailstone-qol 4300f2e14fa952b9da093aa9dfb0cd74d35195def8083748106afdffaacf645e
+addon scribe fryguy503/hailstone-scribe d68eafe7386b8eb66e3c20d58b150ad7cdce01cd92c2385574c176ca54656961
 
 # Tools (the tool kind needs client 0.7.0-beta or later).
 addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
