@@ -34,6 +34,7 @@ addon Bidwatch fryguy503/hailstone-bidwatch c53a3cbf5a41621762b22011ec3f5098967f
 addon qol allhopeislost/hailstone-qol 4300f2e14fa952b9da093aa9dfb0cd74d35195def8083748106afdffaacf645e
 addon scribe fryguy503/hailstone-scribe d68eafe7386b8eb66e3c20d58b150ad7cdce01cd92c2385574c176ca54656961
 addon lifeline fryguy503/hailstone-lifeline 43d4d53f6cac849672f159213291639dcb7d3f4a1a3c77f5f0fbca40b22596dd
+addon tributemanager allhopeislost/hailstone-tribute-manager e7ff303d73e072fcc9f712196d4aefae7db1b30503dadeda9a0db9a92742b8b5
 
 # Tools (the tool kind needs client 0.7.0-beta or later).
 addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
