@@ -36,6 +36,9 @@ addon scribe fryguy503/hailstone-scribe d68eafe7386b8eb66e3c20d58b150ad7cdce01cd
 addon lifeline fryguy503/hailstone-lifeline 43d4d53f6cac849672f159213291639dcb7d3f4a1a3c77f5f0fbca40b22596dd
 addon tributemanager allhopeislost/hailstone-tribute-manager e7ff303d73e072fcc9f712196d4aefae7db1b30503dadeda9a0db9a92742b8b5
 
+# Interfaces (the ui kind adds a selectable interface).
+addon depth-ui mlinuxguy/hailstone-depth-ui c7f75eebf8a9e69f27474445f6e5d2cc648c34844d474cc898b98657650a1d8b
+
 # Tools (the tool kind needs client 0.7.0-beta or later).
 addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 
