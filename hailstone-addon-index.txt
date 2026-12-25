@@ -1,5 +1,5 @@
 hailstone-addon-index 1
-serial 1797723319
+serial 1798230105
 # Hailstone's add-ons. Hailstone lists them all in its add-on store, and suggests a server's own add-on, on its login
 # screen, to a player whose login server lists one of its worlds. An add-on with no world line is for any server: it
 # is in the store and never suggested. Format: README.md. Sign with tools/sign.sh after every change.
@@ -36,10 +36,13 @@ addon scribe fryguy503/hailstone-scribe d68eafe7386b8eb66e3c20d58b150ad7cdce01cd
 addon lifeline fryguy503/hailstone-lifeline 43d4d53f6cac849672f159213291639dcb7d3f4a1a3c77f5f0fbca40b22596dd
 addon tributemanager allhopeislost/hailstone-tribute-manager e7ff303d73e072fcc9f712196d4aefae7db1b30503dadeda9a0db9a92742b8b5
 
+# Interfaces (the ui kind adds a selectable interface).
+addon depth-ui mlinuxguy/hailstone-depth-ui c7f75eebf8a9e69f27474445f6e5d2cc648c34844d474cc898b98657650a1d8b
+
 # Tools (the tool kind needs client 0.7.0-beta or later).
 addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 
 # Upscalers (Windows only; the add-ons need client 0.7.2-beta or later).
 addon xess projecthailstone/hailstone-xess 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon fsr4 projecthailstone/hailstone-fsr4 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
-signature bd4939b9b28a98a48714e01686e1369559051e548fb1e56f3a2cc8fb9d13cff9b016210aca8e02d1413de2a86143a13250bfd8cec622671cc87f4900bdda4d01
+signature af650fe1e274821ee4d773db7abdd33b35cc8c7d98056d7c322d5b61ae4483387e0bb2e6871bfdea3ea112bfd8784333d78eacd92ab37f391ec46ceb56f2ac0a
