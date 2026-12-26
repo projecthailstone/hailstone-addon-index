@@ -1,5 +1,5 @@
 hailstone-addon-index 1
-serial 1798230105
+serial 1798245651
 # Hailstone's add-ons. Hailstone lists them all in its add-on store, and suggests a server's own add-on, on its login
 # screen, to a player whose login server lists one of its worlds. An add-on with no world line is for any server: it
 # is in the store and never suggested. Format: README.md. Sign with tools/sign.sh after every change.
@@ -23,6 +23,7 @@ addon dpsmeter projecthailstone/hailstone-dpsmeter 1cec1c02c81c578912f0b8dcae842
 addon autoaaspend projecthailstone/hailstone-autoaaspend 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon buffbot projecthailstone/hailstone-buffbot 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon gems projecthailstone/hailstone-gems d91b37f4bf119ee09a54a1ad03cd2dea794f9e2f0d9559684237ba4ae0a2549f
+addon hspython mlinuxguy/hailstone-hspython c7f75eebf8a9e69f27474445f6e5d2cc648c34844d474cc898b98657650a1d8b
 addon stow fryguy503/Hailstone-Stow e16e7fc20ffe507305a3c00bc9007f4d228b054e0a789bf89ccf4ab2d1caf58b
 addon suitcase fryguy503/Hailstone-Suitcase 09f46831acd8883b886a3d0dcf0f1dcf627998a7094ca19e543711533c31cefc
 addon sentinel fryguy503/hailstone-sentinel e610769e0eb17b1e8666f5b7359ac7c5d3a743944d2ee939c2256ad8fd198c5d
@@ -45,4 +46,4 @@ addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae8
 # Upscalers (Windows only; the add-ons need client 0.7.2-beta or later).
 addon xess projecthailstone/hailstone-xess 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon fsr4 projecthailstone/hailstone-fsr4 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
-signature af650fe1e274821ee4d773db7abdd33b35cc8c7d98056d7c322d5b61ae4483387e0bb2e6871bfdea3ea112bfd8784333d78eacd92ab37f391ec46ceb56f2ac0a
+signature dff328335d03484dbce9de97b019126be9d166f2a7cc770a5e36ba6f1df5046b7f0d12a860633fa656ecf166f123c76f9564655f7e284990502864e64f817207
