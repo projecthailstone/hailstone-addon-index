@@ -1,5 +1,5 @@
 hailstone-addon-index 1
-serial 1798245651
+serial 1798593621
 # Hailstone's add-ons. Hailstone lists them all in its add-on store, and suggests a server's own add-on, on its login
 # screen, to a player whose login server lists one of its worlds. An add-on with no world line is for any server: it
 # is in the store and never suggested. Format: README.md. Sign with tools/sign.sh after every change.
@@ -18,6 +18,8 @@ world voidforged * Voidforged
 addon nms projecthailstone/hailstone-nms 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 
 # For any server.
+addon e3 RekkasGit/E3Next-Release 8f4ed3e9e4e32ed9fd0d6ce01ebd8b5bfd65b70515b084b2f2cd6943277d1246
+addon hsmono RekkasGit/HSMono 8f4ed3e9e4e32ed9fd0d6ce01ebd8b5bfd65b70515b084b2f2cd6943277d1246
 addon autocombat projecthailstone/hailstone-autocombat 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon dpsmeter projecthailstone/hailstone-dpsmeter 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon autoaaspend projecthailstone/hailstone-autoaaspend 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
@@ -46,4 +48,4 @@ addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae8
 # Upscalers (Windows only; the add-ons need client 0.7.2-beta or later).
 addon xess projecthailstone/hailstone-xess 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon fsr4 projecthailstone/hailstone-fsr4 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
-signature dff328335d03484dbce9de97b019126be9d166f2a7cc770a5e36ba6f1df5046b7f0d12a860633fa656ecf166f123c76f9564655f7e284990502864e64f817207
+signature 359b5aa662c9316d8a7cfd9180ac0e60ecd2a1a5e83249807c7b0508800418fc26ea7cc8da7f69b19d340fdee1c3af3728d380783f8e5b6cc40857529c4e3308
